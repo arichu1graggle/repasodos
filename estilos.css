@@ -1,0 +1,67 @@
+.body{
+    background-color: darkred;
+    font-family: 'Times New Roman', Times, serif;
+}
+#contenedor{
+    background-color: blanchedalmond;
+    margin: 30px;
+    padding: 25px;
+}
+.encabezado{
+    background-color: burlywood;
+    color: black;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.principal{
+    background-color: darkgray;
+    padding: 20px;
+}
+.menu{
+    background-color: whitesmoke;
+    margin: 20px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.menu a{
+    color: darkkhaki;
+    text-decoration: none;
+}
+.seccion1{
+    background-color: salmon;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.seccion2{
+background-color: azure;
+padding: 20px;
+margin-bottom: 20px;
+justify-content: space-between;
+}
+.pie{
+    background-color: khaki;
+    text-align: center;
+}
+.card{
+    background-color: slateblue;
+    padding: 20px;
+    margin: 10px;
+    width: 30%;
+}
+@media(max-width:768px){
+.seccion1{
+    flex-direction: column;
+    align-items: center;
+}
+h3{
+    text-align: center;
+    color: skyblue;
+}
+.card{
+    width: 90%;
+}
+}
